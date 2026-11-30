@@ -1,0 +1,7 @@
+<Bindings>
+    <Binding name="BATATA_HIDE_SEEK_TOGGLE" category="Batata Hide &amp; Seek" runOnUp="true">
+        if keystate == "up" then
+            Batata_Hide_Seek_Toggle()
+        end
+    </Binding>
+</Bindings>

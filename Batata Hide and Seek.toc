@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: |cffffcc66Batata Hide & Seek|r
+## Notes: Hide player names, friendly nameplates, the minimap, and the UI with a configurable key.
+## Author: Rani
+## Version: 1.0.0
+## SavedVariablesPerCharacter: Batata_Hide_Seek_Restore
+## IconTexture: Interface\Icons\INV_Misc_Spyglass_03
+## X-Category: Miscellaneous
+
+Core.lua
