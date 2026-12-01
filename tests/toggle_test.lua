@@ -1,5 +1,10 @@
 local originalSettings = {
     UnitNameOwn                                       = "1",
+    UnitNameNPC                                       = "1",
+    UnitNameFriendlySpecialNPCName                    = "1",
+    UnitNameHostleNPC                                 = "1",
+    UnitNameInteractiveNPC                            = "1",
+    UnitNameNonCombatCreatureName                     = "1",
     UnitNameFriendlyPlayerName                        = "1",
     UnitNameFriendlyMinionName                        = "0",
     UnitNameEnemyPlayerName                           = "1",
@@ -181,11 +186,11 @@ CheckSettings(false, "1")
 blockHideUI = false
 
 Batata_Hide_Seek_Toggle()
-blockedSetting = "UnitNameOwn"
+blockedSetting = "UnitNameInteractiveNPC"
 Batata_Hide_Seek_Toggle()
 assert(shown and not minimapCover.shown)
-assert(Batata_Hide_Seek_Restore.UnitNameOwn == "1")
-assert(next(Batata_Hide_Seek_Restore, "UnitNameOwn") == nil)
+assert(Batata_Hide_Seek_Restore.UnitNameInteractiveNPC == "1")
+assert(next(Batata_Hide_Seek_Restore, "UnitNameInteractiveNPC") == nil)
 blockedSetting = nil
 Batata_Hide_Seek_Toggle()
 assert(not Batata_Hide_Seek_Restore)

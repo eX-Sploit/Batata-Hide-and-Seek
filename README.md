@@ -10,7 +10,7 @@ Play hide-and-seek in WoW Forever without overhead names giving away hiding spot
 
 ## Play a round
 
-Press your key outside combat to enter **Hide & Seek Mode**. The addon blacks out the minimap and hides the game interface, friendly player nameplates, and overhead names for you, other players, and their minions.
+Press your key outside combat to enter **Hide & Seek Mode**. The addon blacks out the minimap and hides the game interface, friendly player nameplates, and overhead names for players, minions, and NPCs, including critters and companions.
 
 Press the same key again to bring back the interface and minimap and restore your previous name and nameplate settings. If you exit during combat, those settings are restored after combat ends.
 

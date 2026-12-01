@@ -4,6 +4,11 @@ BINDING_NAME_BATATA_HIDE_SEEK_TOGGLE = "Toggle Hide & Seek Mode"
 local visibilitySettings = {
     "UnitNameOwn",
     "UnitSurnameOwn",
+    "UnitNameNPC",
+    "UnitNameFriendlySpecialNPCName",
+    "UnitNameHostleNPC",
+    "UnitNameInteractiveNPC",
+    "UnitNameNonCombatCreatureName",
     "UnitNameFriendlyPlayerName",
     "UnitNameFriendlyMinionName",
     "UnitNameEnemyPlayerName",
